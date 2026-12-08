@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SanMedStudio — Sound Effects for Games and Video</title>
+<meta name="description" content="SanMedStudio makes ready-to-use sound effect libraries for game developers and video creators: game UI, fantasy magic, horror, sci-fi, explosions, trailer and commercial SFX. 24-bit / 48 kHz WAV.">
+<meta property="og:title" content="SanMedStudio — Sound Effects for Games and Video">
+<meta property="og:image" content="assets/covers/gui01.jpg">
+<style>
+:root{--bg:#0e0f12;--card:#16181d;--line:#2a2d35;--txt:#e9ecf2;--dim:#9aa2b2;--amb:#ffa53d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#2a1d12,var(--bg) 55%) fixed var(--bg);color:var(--txt);font:16px/1.55 "Avenir Next","Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--amb)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--amb);outline-offset:2px}
+nav{display:flex;gap:20px;align-items:center;max-width:1120px;margin:0 auto;padding:18px 16px;flex-wrap:wrap}
+nav .logo{font-weight:700;letter-spacing:5px;font-size:14px;color:var(--amb);text-decoration:none;margin-right:auto}
+nav a{color:var(--txt);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--amb)}
+header,main,footer,section{max-width:1120px;margin:0 auto;padding:0 16px}
+header{padding-top:48px;padding-bottom:40px}
+h1{font:700 clamp(34px,6vw,58px)/1.05 "DIN Condensed","Bebas Neue","Arial Narrow",sans-serif;letter-spacing:1px;margin:0 0 16px}
+.lead{font-size:clamp(16px,2.2vw,19px);color:var(--dim);max-width:720px;margin:0 0 24px}
+.facts{display:flex;gap:10px;flex-wrap:wrap;padding:0;margin:0;list-style:none}
+.facts li{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--dim)}
+h2{font-size:24px;margin:48px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.cat{margin:0;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--amb)}
+h3{margin:4px 0 2px;font-size:18px;line-height:1.25}
+.sub{margin:0 0 8px;font-size:14px;color:var(--txt)}
+.desc{margin:0 0 14px;font-size:14px;color:var(--dim);flex:1}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+button.play{font:inherit;font-size:14px;font-weight:600;cursor:pointer;border:1px solid var(--line);background:#ffffff0d;color:var(--txt);border-radius:999px;padding:8px 16px;min-height:40px}
+button.play.on{background:var(--amb);border-color:var(--amb);color:#1a0f03}
+.buy{font-size:14px;font-weight:600;text-decoration:none;border:1px solid var(--amb);border-radius:999px;padding:8px 16px;min-height:40px;display:inline-flex;align-items:center}
+.buy:hover{background:var(--amb);color:#1a0f03}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.box h3{margin-top:0}
+.box p,.box li{color:var(--dim);font-size:15px}
+#contact .box{max-width:640px}
+.mail{font-size:18px;font-weight:600;word-break:break-all}
+.todo{color:#ff6b6b}
+footer{padding-top:40px;padding-bottom:40px;color:var(--dim);font-size:13px}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <a class="logo" href="#top">SANMEDSTUDIO</a>
+  <a href="#collections">Collections</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+<header id="top">
+  <h1>Sound effects for games and video</h1>
+  <p class="lead">SanMedStudio is an independent sound effects label. We make ready-to-use SFX libraries for game developers, trailer editors and motion designers: game UI, fantasy magic, horror creatures and atmospheres, sci-fi, explosions, trailer and commercial sounds.</p>
+  <ul class="facts">
+    <li>9 collections</li><li>24-bit / 48 kHz WAV</li><li>One file per sound, named by function</li><li>Royalty-free license</li>
+  </ul>
+</header>
+<main>
+  <section id="collections" aria-labelledby="h-col" style="padding:0">
+    <h2 id="h-col">Collections</h2>
+    <div class="grid">
+    <article class="card">
+      <a class="img" href="https://sanmedstudio.itch.io/game-ui-interface-sfx-vol-01"><img src="assets/covers/gui01.jpg" width="960" height="540" loading="lazy" alt="Game UI &amp; Interface SFX Vol. 01 cover"></a>
+      <div class="body">
+        <p class="cat">Game UI</p>
+        <h3>Game UI &amp; Interface SFX Vol. 01</h3>
+        <p class="sub">134 Menu, Click, Reward &amp; HUD Sounds</p>
+        <p class="desc">134 game UI sounds: buttons, menus, confirm &amp; error, rewards, inventory, sci-fi &amp; fantasy HUD.</p>
+        <div class="row">
+          <button class="play" data-src="assets/audio/gui01-preview.mp3" aria-label="Play preview of Game UI &amp; Interface SFX Vol. 01"><span class="ico">▶</span> Preview</button>
+          <a class="buy" href="https://sanmedstudio.itch.io/game-ui-interface-sfx-vol-01">$5.99 · Get it on itch.io</a>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <a class="img" href="https://sanmedstudio.itch.io/fantasy-magic-spells-sfx-vol-01"><img src="assets/covers/fm01.jpg" width="960" height="540" loading="lazy" alt="Fantasy Magic &amp; Spells SFX Vol. 01 cover"></a>
+      <div class="body">
+        <p class="cat">Fantasy / RPG</p>
+        <h3>Fantasy Magic &amp; Spells SFX Vol. 01</h3>
+        <p class="sub">149 Fire, Ice, Lightning &amp; Dark Spell Sounds</p>
+        <p class="desc">149 RPG spell sounds: fire, ice, lightning, healing, curses, portals, shields, summoning + 3 loops.</p>
+        <div class="row">
+          <button class="play" data-src="assets/audio/fm01-preview.mp3" aria-label="Play preview of Fantasy Magic &amp; Spells SFX Vol. 01"><span class="ico">▶</span> Preview</button>
+          <a class="buy" href="https://sanmedstudio.itch.io/fantasy-magic-spells-sfx-vol-01">$6.99 · Get it on itch.io</a>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <a class="img" href="https://sanmedstudio.itch.io/alien-biohorror-vol-01"><img src="assets/covers/ab01.jpg" width="960" height="540" loading="lazy" alt="Alien Biohorror Vol. 01 cover"></a>
+      <div class="body">
+        <p class="cat">Horror</p>
+        <h3>Alien Biohorror Vol. 01</h3>
+        <p class="sub">59 Monster &amp; Creature SFX: Growls, Breathing, Slime</p>
+        <p class="desc">59 creature sounds for horror &amp; sci-fi: growls, screams, breathing, slime, swarms, hive ambiences.</p>
+        <div class="row">
+          <button class="play" data-src="assets/audio/ab01-preview.mp3" aria-label="Play preview of Alien Biohorror Vol. 01"><span class="ico">▶</span> Preview</button>
+          <a class="buy" href="https://sanmedstudio.itch.io/alien-biohorror-vol-01">$9.99 · Get it on itch.io</a>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <a class="img" href="https://sanmedstudio.itch.io/dark-cinematic-atmospheres-vol-01"><img src="assets/covers/da01.jpg" width="960" height="540" loading="lazy" alt="Dark Cinematic Atmospheres Vol. 01 cover"></a>
+      <div class="body">
+        <p class="cat">Horror</p>
+        <h3>Dark Cinematic Atmospheres Vol. 01</h3>
+        <p class="sub">57 Horror Ambiences + 35 Seamless Loops</p>
+        <p class="desc">57 long dark ambiences (90–120 s) + 35 seamless loops for horror games and cinematic scenes.</p>
+        <div class="row">
+          <button class="play" data-src="assets/audio/da01-preview.mp3" aria-label="Play preview of Dark Cinematic Atmospheres Vol. 01"><span class="ico">▶</span> Preview</button>
+          <a class="buy" href="https://sanmedstudio.itch.io/dark-cinematic-atmospheres-vol-01">$14.99 · Get it on itch.io</a>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <a class="img" href="https://sanmedstudio.itch.io/ethereal-voices-vol-01"><img src="assets/covers/ev01.jpg" width="960" height="540" loading="lazy" alt="Ethereal Voices Vol. 01 cover"></a>
+      <div class="body">
+        <p class="cat">Horror</p>
+        <h3>Ethereal Voices Vol. 01</h3>
+        <p class="sub">80 Ghostly Female Whispers, Cries &amp; Choirs</p>
+        <p class="desc">80 female voice SFX: whispers, cries, screams, wordless choirs, ghostly singing + 4 spoken lines.</p>
+        <div class="row">
+          <button class="play" data-src="assets/audio/ev01-preview.mp3" aria-label="Play preview of Ethereal Voices Vol. 01"><span class="ico">▶</span> Preview</button>
+          <a class="buy" href="https://sanmedstudio.itch.io/ethereal-voices-vol-01">$9.99 · Get it on itch.io</a>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <a class="img" href="https://sanmedstudio.itch.io/destruction-explosions-vol-01"><img src="assets/covers/de01.jpg" width="960" height="540" loading="lazy" alt="Destruction &amp; Explosions Vol. 01 cover"></a>
+      <div class="body">
+        <p class="cat">Action</p>
+        <h3>Destruction &amp; Explosions Vol. 01</h3>
+        <p class="sub">39 Explosion, Collapse, Glass &amp; Metal SFX</p>
+        <p class="desc">39 explosion &amp; destruction sounds: blasts, building collapses, glass, metal, rockfalls, shockwaves.</p>
+        <div class="row">
+          <button class="play" data-src="assets/audio/de01-preview.mp3" aria-label="Play preview of Destruction &amp; Explosions Vol. 01"><span class="ico">▶</span> Preview</button>
+          <a class="buy" href="https://sanmedstudio.itch.io/destruction-explosions-vol-01">$6.99 · Get it on itch.io</a>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <a class="img" href="https://sanmedstudio.itch.io/sci-fi-space-vol-01"><img src="assets/covers/sf01.jpg" width="960" height="540" loading="lazy" alt="Sci-Fi &amp; Space Vol. 01 cover"></a>
+      <div class="body">
+        <p class="cat">Sci-fi</p>
+        <h3>Sci-Fi &amp; Space Vol. 01</h3>
+        <p class="sub">30 Starship, Laser, Portal &amp; Robot SFX</p>
+        <p class="desc">30 sci-fi sounds: starship engines, flybys, weapons &amp; shields, portals, robots, space ambiences.</p>
+        <div class="row">
+          <button class="play" data-src="assets/audio/sf01-preview.mp3" aria-label="Play preview of Sci-Fi &amp; Space Vol. 01"><span class="ico">▶</span> Preview</button>
+          <a class="buy" href="https://sanmedstudio.itch.io/sci-fi-space-vol-01">$6.99 · Get it on itch.io</a>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <a class="img" href="https://sanmedstudio.itch.io/cinematic-essentials-vol-01"><img src="assets/covers/ce01.jpg" width="960" height="540" loading="lazy" alt="Cinematic Essentials Vol. 01 cover"></a>
+      <div class="body">
+        <p class="cat">Trailer</p>
+        <h3>Cinematic Essentials Vol. 01</h3>
+        <p class="sub">20 Trailer Impacts, Braams, Whooshes &amp; Risers</p>
+        <p class="desc">20 trailer SFX for games, cutscenes, videos: impacts, braams, whooshes, risers, sci-fi transitions.</p>
+        <div class="row">
+          <button class="play" data-src="assets/audio/ce01-preview.mp3" aria-label="Play preview of Cinematic Essentials Vol. 01"><span class="ico">▶</span> Preview</button>
+          <a class="buy" href="https://sanmedstudio.itch.io/cinematic-essentials-vol-01">$4.99 · Get it on itch.io</a>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <a class="img" href="https://sanmedstudio.itch.io/luxury-commercial-sfx-vol-01"><img src="assets/covers/lc01.jpg" width="960" height="540" loading="lazy" alt="Luxury Commercial SFX Vol. 01 cover"></a>
+      <div class="body">
+        <p class="cat">Video / Ads</p>
+        <h3>Luxury Commercial SFX Vol. 01</h3>
+        <p class="sub">82 Logo Reveal, Whoosh &amp; Product Sounds</p>
+        <p class="desc">82 sounds for ads, logo reveals &amp; motion design: whooshes, metal &amp; glass, silk, liquids, impacts.</p>
+        <div class="row">
+          <button class="play" data-src="assets/audio/lc01-preview.mp3" aria-label="Play preview of Luxury Commercial SFX Vol. 01"><span class="ico">▶</span> Preview</button>
+          <a class="buy" href="https://sanmedstudio.itch.io/luxury-commercial-sfx-vol-01">$9.99 · Get it on itch.io</a>
+        </div>
+      </div>
+    </article>
+    </div>
+    <p class="desc" style="margin-top:16px">Each preview plays the first 30 seconds of the collection's demo. Every sound can be heard in full on the store page before buying. A <a href="https://sanmedstudio.itch.io/free-cinematic-sound-sampler">free sampler</a> with 12 sounds is also available.</p>
+  </section>
+  <section id="about" aria-labelledby="h-about" style="padding:0">
+    <h2 id="h-about">About</h2>
+    <div class="cols">
+      <div class="box"><h3>How the sounds are made</h3>
+        <p>The source sounds are generated with an AI audio model (Stable Audio by Stability AI). Each collection is then curated, edited, trimmed, leveled and checked by hand, and packaged with consistent naming and folders. The AI use is disclosed on every store page.</p></div>
+      <div class="box"><h3>Technical format</h3>
+        <ul><li>WAV, 24-bit, 48 kHz, stereo</li><li>Single sounds, not long reels</li><li>Seamless loops where marked</li><li>Works in Unity, Unreal, Godot, GameMaker and any video editor</li></ul></div>
+      <div class="box"><h3>License</h3>
+        <p>Royalty-free use in unlimited commercial and non-commercial games, videos, ads, music and client work, worldwide. You may not resell, share or give away the sounds themselves, register them with Content ID, or use them to train AI models. The full license text is included with every download.</p></div>
+    </div>
+  </section>
+  <section id="contact" aria-labelledby="h-contact" style="padding:0">
+    <h2 id="h-contact">Contact</h2>
+    <div class="box">
+      <p>Questions about the sounds, licensing or custom requests:</p>
+      <p><a class="mail" href="mailto:sanxmed@gmail.com">sanxmed@gmail.com</a></p>
+      <p>Store: <a href="https://sanmedstudio.itch.io">sanmedstudio.itch.io</a></p>
+    </div>
+  </section>
+</main>
+<footer>© 2026 SanMedStudio. All sound collections are available on itch.io.</footer>
+<script>
+const a=new Audio();let cur=null;
+function stop(){if(cur){cur.classList.remove('on');cur.querySelector('.ico').textContent='▶';}cur=null;}
+document.querySelectorAll('button.play').forEach(b=>b.addEventListener('click',()=>{
+  if(cur===b){a.pause();stop();return;}
+  stop();a.src=b.dataset.src;a.play().catch(()=>stop());cur=b;b.classList.add('on');b.querySelector('.ico').textContent='❚❚';
+}));
+a.addEventListener('ended',stop);
+</script>
+</body>
+</html>
